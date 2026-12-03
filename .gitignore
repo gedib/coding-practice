@@ -1,0 +1,10 @@
+# Compiled C++ binaries (with or without extensions)
+*
+!*.*
+!*/
+
+# Specific compiled & editor files
+*.out
+*.exe
+*.class
+.vscode/
