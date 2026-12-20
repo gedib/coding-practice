@@ -1,5 +1,4 @@
-public class exerecice {
-    static class Employee {
+    class Employee {
         private int empid;
         private String empName;
         private float salary;
@@ -21,8 +20,8 @@ public class exerecice {
         public float getsalary(){
             return salary;
         }
-
     }
+public class exerecice {
     public static void main(String[] args) {
         Employee e1 = new Employee();
         Employee e2 = new Employee();
